@@ -36,8 +36,7 @@ A deep learning-powered web app built with **Streamlit** that predicts stock clo
 
 ```
 stock-predictor/
-├── main.py                   
-├── keras_model.keras         
+├── main.py                           
 ├── LSTM_model.ipynb          
 ├── requirements.txt          
 └── README.md                 
