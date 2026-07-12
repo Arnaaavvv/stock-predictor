@@ -110,6 +110,8 @@ Date range used for training/testing: **2010-01-01 to 2025-12-31**.
 
 ---
 
+Check the live app here : [`link`](https://stock-predictor07.streamlit.app/)
+
 ## 🌐 Data Source & Credits
 
 Price data is sourced live from **Yahoo Finance** via the [`yfinance`](https://github.com/ranaroussi/yfinance) Python package. No proprietary or licensed dataset is bundled with this repo.
